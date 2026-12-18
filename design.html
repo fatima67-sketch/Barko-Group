@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar-IQ" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>باركو كروب | الأثاث والمطابخ التركية</title>
+  <meta name="description" content="تصفّح مطابخ باركو وغرف النوم والملابس والأثاث المصمّم حسب القياس من معرضنا في الحلّة، بابل.">
+  <link rel="icon" href="images/mark.svg">
+  <link rel="stylesheet" href="lib/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/site.css">
+  
+</head>
+<body class="project" id="top">
+  <header>
+    <div class="wrap topbar">
+      <button class="mobile" id="toggle" data-icon="menu" aria-label="القائمة" aria-expanded="false" aria-controls="nav"></button>
+      <a href="index.html" class="brand" aria-label="باركو كروب، الرئيسية">
+        <svg viewBox="0 0 74 74" fill="currentColor" aria-hidden="true"><path d="M1 1v72h48zM11 1h62v57h-8V9H16zM54 65h19v8H59z"/></svg>
+        <span>باركو كروب<small lang="en">BARKO GROUP</small></span>
+      </a>
+      <nav id="nav" aria-label="القائمة الرئيسية">
+        <a href="index.html#top" >الرئيسية</a>
+        <a href="index.html#collection">التصاميم</a>
+        <a href="index.html#about">عن باركو</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+      <div class="tools">
+        <button id="find" data-icon="search" aria-label="بحث"></button>
+        <button id="saved" data-icon="heart" aria-label="المفضلة"></button>
+        <a class="contact-link" href="https://wa.me/9647887833366" target="_blank" rel="noopener">
+          <span data-icon="whatsapp"></span> واتساب
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <nav class="crumb" aria-label="مسار الصفحة">
+        <a href="index.html#collection">معرض التصاميم</a>
+        <span data-icon="chevron-left"></span><a id="group-link"></a>
+        <span data-icon="chevron-left"></span><span id="product-name"></span>
+      </nav>
+      <article class="detail">
+        <div class="gallery">
+          <div class="photo-area">
+            <div id="photos" class="swiper"><div class="swiper-wrapper"></div></div>
+            <button class="circle enlarge" aria-label="تكبير الصورة" data-icon="maximize-2"></button>
+            <button class="circle previous" aria-label="الصورة السابقة" data-icon="chevron-right"></button>
+            <button class="circle next" aria-label="الصورة التالية" data-icon="chevron-left"></button>
+            <span class="counter" dir="ltr"></span>
+          </div>
+          <div id="thumbs" aria-label="صور التصميم"></div>
+        </div>
+        <section id="specs"></section>
+      </article>
+      <section class="related"><h2>تصاميم من نفس القسم</h2><div class="grid"></div></section>
+    </div>
+    <dialog class="zoom" aria-label="صورة التصميم بحجم كبير">
+      <div class="swiper" id="viewer"><div class="swiper-wrapper"></div></div>
+      <button class="circle close" aria-label="إغلاق" data-icon="x"></button>
+      <button class="circle previous" aria-label="الصورة السابقة" data-icon="chevron-right"></button>
+      <button class="circle next" aria-label="الصورة التالية" data-icon="chevron-left"></button>
+      <span class="counter" dir="ltr"></span>
+    </dialog>
+  </main>
+  <footer id="contact">
+    <div class="wrap foot">
+      <div><h2>معرض باركو</h2><p>بابل، الحلّة، شارع 80 نجف<br>مقابل سمارت فيو</p></div>
+      <div><h3>اتصل بنا</h3>
+        <a href="tel:+9647887833366" dir="ltr">0788 783 3366</a>
+        <a href="tel:+9647829022723" dir="ltr">0782 902 2723</a>
+      </div>
+      <div><h3>راسلنا</h3>
+        <a href="https://wa.me/9647887833366" target="_blank" rel="noopener"><span data-icon="whatsapp"></span> واتساب</a>
+        <a href="https://www.instagram.com/barko.group/" target="_blank" rel="noopener"><span data-icon="instagram"></span> إنستغرام</a>
+      </div>
+      <a class="to-top" href="#top">أعلى الصفحة ↑</a>
+    </div>
+    <div class="wrap credit" dir="ltr">© BARKO GROUP</div>
+  </footer>
+  <dialog id="explore" aria-labelledby="panel-title">
+    <div class="panel-head"><h2 id="panel-title"></h2><button aria-label="إغلاق" data-icon="x" class="close"></button></div>
+    <input id="query" type="search" placeholder="ابحث باسم التصميم، اللون أو الرقم" aria-label="بحث في التصاميم">
+    <div class="panel-list"></div>
+  </dialog>
+  <noscript>فعّل جافاسكربت لعرض الصور أو <a href="https://www.instagram.com/barko.group/">تصفّح باركو على إنستغرام</a>.</noscript>
+  <script src="lib/swiper-bundle.min.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/designs.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/design.js"></script>
+</body>
+</html>
